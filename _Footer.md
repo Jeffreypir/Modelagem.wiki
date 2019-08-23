@@ -2,7 +2,16 @@
 
 Autor: Jefferson Bezerra dos Santos
 
-## Etapa 1 : Criação do modelo para análise.
+O estudo de despacho de energia está sendo constituído em etapas elencadas a seguir.
+
+## Etapa 1:
+
+Estudo dos principais modelos para análise do despacho de energia, em particular o caso brasileiro.  
+Ao longo do trabalho verificou-se que a utilização da Programação Dinâmica Dual Estocástica possue  
+qualidades excepcionais para descrever o despacho de energia. Desta forma, sendo escolhida como a  
+base para o estudo.
+
+## Etapa 2 : Criação do modelo para análise.
 
 O Modelo é constituído por duas usinas em cascata hidrelétrica H1 e hidrelétrica H2   
 e duas termelétricas associdas T1 e T2. Devendo respeita a demanda,
@@ -23,3 +32,4 @@ _vt = VIN + VIC - VT - VV_.
 * _VIC_ volume incremental da Hidrelétria;
 * _VT_ volume turbinado;
 * _VV_ volume vertido;
+
