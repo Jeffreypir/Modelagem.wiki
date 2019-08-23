@@ -14,7 +14,7 @@ base para o estudo.
 ## Etapa 2 : Criação do modelo para análise.
 
 O Modelo é constituído por duas usinas em cascata hidrelétrica H1 e hidrelétrica H2   
-e duas termelétricas associdas T1 e T2. Devendo respeita a demanda,
+e duas termelétricas associdas T1 e T2. O sistema deve suprir a demanda dada por,
 
 &rho;<sub>1</sub>vtH<sub>1</sub> + &rho;<sub>2</sub>vtH<sub>2</sub> + G1 + G2 = Demanda,
 
@@ -23,7 +23,7 @@ e duas termelétricas associdas T1 e T2. Devendo respeita a demanda,
 * _&rho;<sub>2</sub>_ produtibilidade da Hidrelétrica H2;
 * _vH<sub>2</sub>_ volume vértido da Hidrelétrica H2.
 
-E o balanço hídrico,
+E respeitando-se o balanço hídrico,
 
 _vt = VIN + VIC - VT - VV_. 
 
