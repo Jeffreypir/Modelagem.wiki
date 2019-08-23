@@ -7,7 +7,7 @@ O estudo de despacho de energia está sendo constituído em etapas elencadas a s
 ## Etapa 1:
 
 Estudo dos principais modelos para análise do despacho de energia, em particular o caso brasileiro.  
-Ao longo do trabalho verificou-se que a utilização da Programação Dinâmica Dual Estocástica possue  
+Ao longo do trabalho verificou-se que a utilização da Programação Dinâmica Dual Estocástica possui  
 qualidades excepcionais para descrever o despacho de energia. Desta forma, sendo escolhida como a  
 base para o estudo.
 
