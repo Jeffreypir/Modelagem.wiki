@@ -1,6 +1,3 @@
----
-mathjax: true
----
 
 # Despacho de Energia Hidrotérmico 
 
@@ -17,5 +14,4 @@ $$
 	f(x,y) = \sin (x + y)
 $$
 
-oi
    
