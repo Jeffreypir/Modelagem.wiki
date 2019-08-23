@@ -11,7 +11,7 @@ Ao longo do trabalho verificou-se que a utilização da Programação Dinâmica 
 qualidades excepcionais para descrever o despacho de energia. Desta forma, sendo escolhida como a  
 base para o estudo.
 
-## Etapa 2 : Criação do modelo para análise.
+## Etapa 2 : Criação do modelo para análise
 
 O Modelo é constituído por duas usinas em cascata hidrelétrica H1 e hidrelétrica H2   
 e duas termelétricas associdas T1 e T2. O sistema deve suprir a demanda dada por,
