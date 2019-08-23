@@ -10,4 +10,4 @@ O Modelo é constituído por duas usinas em cascata hidrelétrica H1 e hidrelét
 e duas termelétricas associdas T1 e T2. Devendo respeiata a equação de demanda dada por: 
 
 
-  f(x,y)= <sub>&theta 
+  f(x,y)= <sub>&theta;<\sub>
