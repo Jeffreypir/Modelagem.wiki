@@ -17,3 +17,9 @@ e duas termelétricas associdas T1 e T2. Devendo respeita a demanda,
 E o balanço hídrico,
 
 _vt = VIN + VIC - VT - VV_. 
+
+* _vt_ volume em qualquer instante de tempo;
+* _VIN_ volume inicial da Hidrelétrica;
+* _VIC_ volume incremental da Hidrelétria;
+* _VT_ volume turbinado;
+* _VV_ volume vertido;
