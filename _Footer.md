@@ -4,7 +4,7 @@ Autor: Jefferson Bezerra dos Santos
 
 O estudo de despacho de energia está sendo constituído em etapas elencadas a seguir.
 
-## Etapa 1:
+## Etapa 1: Estudo de caso
 
 Estudo dos principais modelos para análise do despacho de energia, em particular o caso brasileiro.  
 Ao longo do trabalho verificou-se que a utilização da Programação Dinâmica Dual Estocástica possui  
