@@ -15,3 +15,5 @@ as mesmas pastas deste repositório. Para verificar o funcionamento do algoritmo
 
 Observação: Utilizar uma distribuição Gnu/linux tornará a implementação do algoritmos mais fácil. A documentação deste
 projeto está incompleta, ainda fazendo a documentação.
+
+oi
