@@ -13,5 +13,5 @@ e duas termelétricas associdas T1 e T2. Devendo respeita a demanda e o balanço
 
 * _&rho;<sub>1</sub>_ produtibilidade da Hidrelétrica H1;
 * _vtH<sub>1</sub>_ volume vértido da Hidrelétrica H1; 
-* _&rho;<sub>1</sub>_ produtibilidade da Hidrelétrica H1;
-* _vtH<sub>1</sub>_ volume vértido da Hidrelétrica H2.
+* _&rho;<sub>2</sub>_ produtibilidade da Hidrelétrica H1;
+* _vtH<sub>2</sub>_ volume vértido da Hidrelétrica H2.
