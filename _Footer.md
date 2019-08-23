@@ -1,8 +1,4 @@
----
-<script src='https://cdnjs.cloudflare.com/ajax/libs/mathjax/2.7.5/MathJax.js?config=TeX-MML-AM_CHTML' async></script>
-mathjax:true
----
-
+<script src="https://cdn.mathjax.org/mathjax/latest/MathJax.js?config=TeX-AMS-MML_HTMLorMML" type="text/javascript"></script>
 # Despacho de Energia Hidrotérmico 
 
 Autor: Jefferson Bezerra dos Santos
@@ -12,6 +8,6 @@ Autor: Jefferson Bezerra dos Santos
 Criação do modelo para análise.
 
 O Modelo é constituído por duas usinas em cascata hidrelétrica H1 e hidrelétrica H2   
-e duas termelétricas associdas T1 e T2. Devendo respeiata a equação de demanda dada por: 
+e duas termelétricas associdas T1 e T2. Devendo respeita a demanda e o balanço hídrico. 
 
 
